@@ -1,0 +1,21 @@
+{
+  "appearance": {
+    "contrastScrollbars": false,
+    "locale": "ru",
+    "mainToolbar": {
+      "center": [],
+      "hidden": [],
+      "left": [
+        "project",
+        "vcs.branch"
+      ],
+      "right": [
+        "build.project",
+        "run.widget"
+      ]
+    },
+    "reduceMotion": false,
+    "theme": "plugin:gavinin.openidea-rainbow-code/rainbow-code-dark",
+    "zoom": 110
+  }
+}

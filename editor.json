@@ -1,0 +1,20 @@
+{
+  "actionsOnSave": {
+    "cleanup": true,
+    "optimizeImports": true
+  },
+  "editor": {
+    "appearance": {
+      "rainbowIndentGuides": true,
+      "smoothCaretBlinking": true,
+      "smoothCaretMovement": true
+    },
+    "autoImport": {
+      "addUnambiguous": true,
+      "optimizeOnTheFly": true
+    },
+    "fontSize": 14,
+    "formatOnSave": true,
+    "ligatures": true
+  }
+}

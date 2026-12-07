@@ -1,0 +1,14 @@
+{
+  "general": {
+    "reopenLastProject": false
+  },
+  "languages": {
+    "black": {
+      "runOnSave": false
+    },
+    "ruff": {
+      "fixOnSave": true,
+      "runOnSave": true
+    }
+  }
+}
