@@ -1,6 +1,7 @@
 {
   "appearance": {
     "contrastScrollbars": false,
+    "fileIconTheme": "song-cc-rock.extra-icons/extra-icons",
     "locale": "ru",
     "mainToolbar": {
       "center": [],
