@@ -16,5 +16,10 @@
     "fontSize": 14,
     "formatOnSave": true,
     "ligatures": true
+  },
+  "spelling": {
+    "ideWords": [
+      "durachyo"
+    ]
   }
 }
