@@ -15,7 +15,10 @@
     },
     "fontSize": 14,
     "formatOnSave": true,
-    "ligatures": true
+    "ligatures": true,
+    "tabs": {
+      "previewTab": true
+    }
   },
   "spelling": {
     "ideWords": [
