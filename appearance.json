@@ -16,6 +16,10 @@
       ]
     },
     "reduceMotion": false,
+    "statusBarWidgets": {
+      "perf.memory": true,
+      "vcs.statusBranch": false
+    },
     "theme": "plugin:gavinin.openidea-rainbow-code/rainbow-code-dark",
     "zoom": 110
   }
