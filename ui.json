@@ -1,5 +1,6 @@
 {
   "openidea.markdown.defaultMode": "editor",
   "openidea.projectTree.options": "{\"showUnityMeta\":false,\"showUnityGenerated\":false,\"showHidden\":false,\"showExcluded\":true,\"compact\":false,\"foldersFirst\":true,\"sortBy\":\"name\",\"autoscrollFromSource\":false,\"autoscrollToSource\":false,\"singleClickOpen\":false,\"singleClickExpand\":false,\"showMembers\":false,\"showRootPaths\":true,\"showFileDetails\":false,\"showScratches\":true,\"horizontalScroll\":true}",
+  "openidea.vim.v1": "{\"enabled\":true,\"handlers\":{}}",
   "openidea.welcome.reopenLastProject": "false"
 }
