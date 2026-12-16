@@ -20,7 +20,7 @@
       "perf.memory": true,
       "vcs.statusBranch": false
     },
-    "theme": "dark",
+    "theme": "plugin:gavinin.openidea-rainbow-code/rainbow-code-dark",
     "zoom": 110
   }
 }
