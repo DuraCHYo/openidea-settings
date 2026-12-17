@@ -1,7 +1,8 @@
 {
   "appearance": {
     "contrastScrollbars": false,
-    "fileIconTheme": "song-cc-rock.extra-icons/extra-icons",
+    "differentToolWindowBackground": false,
+    "fileIconTheme": "lwf.oi-symbols-icons/symbols",
     "locale": "ru",
     "mainToolbar": {
       "center": [],
@@ -20,7 +21,7 @@
       "perf.memory": true,
       "vcs.statusBranch": false
     },
-    "theme": "plugin:gavinin.openidea-rainbow-code/rainbow-code-dark",
+    "theme": "plugin:fidelee.bee-theme/bee-theme",
     "zoom": 110
   }
 }
