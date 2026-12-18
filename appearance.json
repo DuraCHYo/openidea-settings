@@ -21,7 +21,7 @@
       "perf.memory": true,
       "vcs.statusBranch": false
     },
-    "theme": "plugin:ariza.final-theme/aura-dark",
+    "theme": "plugin:ariza.final-theme/jetbrains-dark",
     "zoom": 110
   }
 }
