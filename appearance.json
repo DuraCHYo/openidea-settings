@@ -16,6 +16,7 @@
       ],
       "right": [
         "run.widget",
+        "action:view.toggleZenMode",
         "agents.newTask"
       ]
     },
