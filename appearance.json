@@ -4,6 +4,21 @@
     "differentToolWindowBackground": false,
     "fileIconTheme": "lwf.oi-symbols-icons/symbols",
     "locale": "ru",
+    "mainToolbar": {
+      "center": [],
+      "hidden": [
+        "build.project"
+      ],
+      "icons": {},
+      "left": [
+        "project",
+        "vcs.branch"
+      ],
+      "right": [
+        "run.widget",
+        "agents.newTask"
+      ]
+    },
     "reduceMotion": false,
     "statusBarWidgets": {
       "perf.memory": true,
