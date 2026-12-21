@@ -16,7 +16,7 @@
       ],
       "right": [
         "run.widget",
-        "action:perf.toggleMemoryIndicator",
+        "action:plugin.norosaroyan.go-assistant.review",
         "agents.newTask"
       ]
     },
