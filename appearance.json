@@ -4,18 +4,6 @@
     "differentToolWindowBackground": false,
     "fileIconTheme": "lwf.oi-symbols-icons/symbols",
     "locale": "ru",
-    "mainToolbar": {
-      "center": [],
-      "hidden": [],
-      "left": [
-        "project",
-        "vcs.branch"
-      ],
-      "right": [
-        "build.project",
-        "run.widget"
-      ]
-    },
     "reduceMotion": false,
     "statusBarWidgets": {
       "perf.memory": true,
