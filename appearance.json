@@ -4,22 +4,6 @@
     "differentToolWindowBackground": false,
     "fileIconTheme": "lwf.oi-symbols-icons/symbols",
     "locale": "ru",
-    "mainToolbar": {
-      "center": [],
-      "hidden": [
-        "build.project"
-      ],
-      "icons": {},
-      "left": [
-        "project",
-        "vcs.branch"
-      ],
-      "right": [
-        "run.widget",
-        "action:view.toggleZenMode",
-        "agents.newTask"
-      ]
-    },
     "reduceMotion": false,
     "statusBarWidgets": {
       "editor.readOnly": false,
