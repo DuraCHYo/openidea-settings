@@ -10,5 +10,10 @@
       "fixOnSave": true,
       "runOnSave": true
     }
+  },
+  "vcs": {
+    "confirmation": {
+      "onCreate": "silently"
+    }
   }
 }
