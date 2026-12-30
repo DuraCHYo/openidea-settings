@@ -2,7 +2,7 @@
   "appearance": {
     "contrastScrollbars": false,
     "differentToolWindowBackground": false,
-    "fileIconTheme": "song-cc-rock.extra-icons/extra-icons",
+    "fileIconTheme": "journeybyte.material-icon-theme/material",
     "locale": "ru",
     "mainToolbar": {
       "center": [],
