@@ -8,11 +8,14 @@
     "dengliu.kubernetes": "Kubernetes",
     "depishev.ai-completion": "AI Code Completion",
     "elesshorus.dependency-lens": "Dependency Lens",
+    "jaw52.catppuccin-icons": "Catppuccin Icons",
+    "journeybyte.material-icon-theme": "Material Icon Theme",
     "mrboombastic.gopher-progress-bar": "Gopher Progress Bar",
     "mrichman.just": "Just",
     "muutot.inspection-lens": "Inspection Lens",
     "norosaroyan.go-assistant": "Go Assistant",
     "norosaroyan.go-endpoints": "Go Endpoints",
-    "ruyimg.toolset": "Toolset"
+    "ruyimg.toolset": "Toolset",
+    "song-cc-rock.extra-icons": "Extra Icons"
   }
 }
